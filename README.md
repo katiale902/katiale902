@@ -4,7 +4,7 @@
 
 **Independent developer · Writer · Multidisciplinary creator**
 
-I build software, write, explore art and investigate human behavior — often all at once.
+I build software, write, explore art and investigate human behavior, often all at once.
 
 With a background in criminology and experience across research, finance and business operations, I approach technology through a human lens. I'm as interested in the architecture of a system as I am in the architecture of a story.
 
@@ -33,11 +33,11 @@ Also working with Xcode, Netlify, Canva, editorial design and creative writing.
 
 ## Beyond code
 
-**Art & literature** — Creative writing, visual storytelling, independent publishing and design.
+**Art & literature**: Creative writing, visual storytelling, independent publishing and design.
 
-**Investigation & human nature** — Criminology, psychology, legal research, digital forensics and the fragile boundary between evidence and assumption.
+**Investigation & human nature**: Criminology, psychology, legal research, digital forensics and the fragile boundary between evidence and assumption.
 
-**Entrepreneurship** — Independent ventures, community-building and turning unusual ideas into useful experiences.
+**Entrepreneurship**: Independent ventures, community-building and turning unusual ideas into useful experiences.
 
 ## Currently exploring
 
