@@ -1,6 +1,6 @@
 <p align="center"><img src="editorial-banner.svg" width="1000" alt="A mind in constant exploration. Art, code, literature and human nature."></p>
 
-## Hi, I'm Katia.
+## An independent creative practice
 
 **Independent developer · Writer · Multidisciplinary creator**
 
