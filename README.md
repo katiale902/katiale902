@@ -1,86 +1,57 @@
 <p align="center"><img src="editorial-banner.svg" width="1000" alt="A mind in constant exploration. Art, code, literature and human nature."></p>
 
+## Hi, I'm Katia.
+
 **Independent developer · Writer · Multidisciplinary creator**
 
-I live somewhere between logic and imagination.
+I build software, write, explore art and investigate human behavior — often all at once.
 
-I write, build software, explore art, investigate human behavior and occasionally turn an obscure curiosity into an entire project.
+With a background in criminology and experience across research, finance and business operations, I approach technology through a human lens. I'm as interested in the architecture of a system as I am in the architecture of a story.
 
-With an academic background in criminology and professional experience in research, finance and business operations, I approach technology through a human lens.
+**[Explore my open-source work](https://github.com/katiale902?tab=repositories)** · **[Start a collaboration](https://github.com/katiale902/katiale902/discussions/1)**
 
-I am equally fascinated by the architecture of a software system and the architecture of a story.
+## Selected work
 
-## My worlds
-
-<details open>
-<summary><strong>01 / Technology &amp; Innovation</strong></summary>
-
-Software development, automation, cybersecurity, artificial intelligence and digital experiences.
-
-</details>
-
-<details>
-<summary><strong>02 / Art &amp; Literature</strong></summary>
-
-Creative writing, visual storytelling, editorial design, aesthetics and culture.
-
-</details>
-
-<details>
-<summary><strong>03 / Investigation &amp; Human Nature</strong></summary>
-
-Criminology, psychology, law, digital forensics and the complexities of human behavior.
-
-</details>
-
-<details>
-<summary><strong>04 / Entrepreneurship</strong></summary>
-
-Independent ventures, creative communities and ideas that deserve to exist beyond a notebook.
-
-</details>
-
-## Selected creations
-
-| Project | Exploration |
+| Project | What I'm exploring |
 | --- | --- |
-| Lisbon Dreaming | Art, literature and creative community |
-| Trace Lab | Digital forensics and investigative research |
-| DailyFlow | Technology for the wandering mind |
-| Jobcat | Intelligent career automation |
+| **[Trace Lab](https://github.com/katiale902/trace-lab)** · Public repository | Digital forensics, defensive security and reproducible investigation exercises. |
+| **Lisbon Dreaming** · In development | An independent home for art, literature, creative people and community. |
+| **DailyFlow** · In development | Thoughtful productivity software for a wandering mind. |
+| **Jobcat** · In development | Automation and tools for navigating the job-search process. |
 
-## Tools & Disciplines
+*Projects marked “In development” are not linked to private repositories.*
 
-**Languages & Web Technologies**  
-`Python` · `JavaScript` · `Swift` · `SQL` · `HTML` · `CSS`
+## Technology & tools
 
-**Development & Engineering**  
-`Git` · `GitHub Actions` · `VS Code` · `Xcode` · `Django` · `FastAPI`
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,swift,html,css,git,github,vscode&perline=8" alt="Python, JavaScript, Swift, HTML, CSS, Git, GitHub and VS Code" />
+  <br>
+  <img src="https://skillicons.dev/icons?i=django,fastapi,sqlite,supabase,vercel,cloudflare,githubactions,netlify&perline=8" alt="Django, FastAPI, SQLite, Supabase, Vercel, Cloudflare, GitHub Actions and Netlify" />
+</p>
 
-**Infrastructure & Databases**  
-`Supabase` · `SQLite` · `Vercel` · `Cloudflare` · `Netlify`
+Also working with Xcode, Netlify, Canva, editorial design and creative writing.
 
-**Creative Practice**  
-Canva · Editorial design · Creative writing · Visual storytelling
+## Beyond code
 
-**Research & Investigation — Areas of interest**  
-Digital forensics · OSINT · Legal research · Data analysis
+**Art & literature** — Creative writing, visual storytelling, independent publishing and design.
+
+**Investigation & human nature** — Criminology, psychology, legal research, digital forensics and the fragile boundary between evidence and assumption.
+
+**Entrepreneurship** — Independent ventures, community-building and turning unusual ideas into useful experiences.
 
 ## Currently exploring
 
-The relationship between creativity, technology and human behavior, and what happens when we stop treating them as separate worlds.
+What happens when technology, creativity and human behavior stop being separate worlds.
 
-## Collaborations & Correspondence
+## Collaborations & correspondence
 
 Good ideas rarely belong to one person.
 
-I'm open to meaningful collaborations with developers, artists, writers, designers, researchers and curious minds across disciplines — from experimental technology and independent publications to open-source software, research and new ventures.
+I'm open to collaborating with developers, artists, writers, designers and researchers on open-source experiments, independent publications and public-interest technology.
 
-Whether you have a fully formed project or an idea scribbled in a notebook, I'd love to hear about it.
+**[Start a conversation](https://github.com/katiale902/katiale902/discussions/1)** · [Browse collaboration discussions](https://github.com/katiale902/katiale902/discussions/categories/collaborations-correspondence)
 
-**[Let's make something worth making.](https://github.com/katiale902/katiale902/discussions/1)** · [Browse collaboration discussions](https://github.com/katiale902/katiale902/discussions/categories/collaborations-correspondence)
-
-Discussions are public. Please do not share confidential proposals, personal information or credentials.
+*Discussions are public. Please do not share confidential proposals, personal information or credentials.*
 
 ---
 
