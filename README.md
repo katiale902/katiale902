@@ -1,6 +1,4 @@
-<p align="center"><img src="calico-welcome.svg" width="760" alt="Animated black calico cat welcoming visitors"></p>
-
-# A mind in constant exploration.
+<p align="center"><img src="editorial-banner.svg" width="1000" alt="A mind in constant exploration. Art, code, literature and human nature."></p>
 
 **Independent developer · Writer · Multidisciplinary creator**
 
