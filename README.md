@@ -56,7 +56,7 @@ Independent ventures, creative communities and ideas that deserve to exist beyon
 
 ## Currently exploring
 
-The relationship between creativity, technology and human behavior — and what happens when we stop treating them as separate worlds.
+The relationship between creativity, technology and human behavior, and what happens when we stop treating them as separate worlds.
 
 ---
 
