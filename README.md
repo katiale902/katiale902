@@ -50,9 +50,22 @@ Independent ventures, creative communities and ideas that deserve to exist beyon
 | Jobcat | Intelligent career automation |
 | Funky Cat Haus | Art, branding and entrepreneurship |
 
-## My toolbox
+## Tools & Disciplines
 
-`Python` · `JavaScript` · `Swift` · `SQL` · `Git` · `Supabase` · `Canva`
+**Languages & Web Technologies**  
+`Python` · `JavaScript` · `Swift` · `SQL` · `HTML` · `CSS`
+
+**Development & Engineering**  
+`Git` · `GitHub Actions` · `VS Code` · `Xcode` · `Django` · `FastAPI`
+
+**Infrastructure & Databases**  
+`Supabase` · `SQLite` · `Vercel` · `Cloudflare` · `Netlify`
+
+**Creative Practice**  
+Canva · Editorial design · Creative writing · Visual storytelling
+
+**Research & Investigation — Areas of interest**  
+Digital forensics · OSINT · Legal research · Data analysis
 
 ## Currently exploring
 
