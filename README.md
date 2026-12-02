@@ -48,7 +48,6 @@ Independent ventures, creative communities and ideas that deserve to exist beyon
 | Trace Lab | Digital forensics and investigative research |
 | DailyFlow | Technology for the wandering mind |
 | Jobcat | Intelligent career automation |
-| Funky Cat Haus | Art, branding and entrepreneurship |
 
 ## Tools & Disciplines
 
