@@ -58,6 +58,18 @@ Independent ventures, creative communities and ideas that deserve to exist beyon
 
 The relationship between creativity, technology and human behavior, and what happens when we stop treating them as separate worlds.
 
+## Collaborations & Correspondence
+
+Good ideas rarely belong to one person.
+
+I'm open to meaningful collaborations with developers, artists, writers, designers, researchers and curious minds across disciplines — from experimental technology and independent publications to open-source software, research and new ventures.
+
+Whether you have a fully formed project or an idea scribbled in a notebook, I'd love to hear about it.
+
+**[Let's make something worth making.](https://github.com/katiale902/katiale902/discussions/1)** · [Browse collaboration discussions](https://github.com/katiale902/katiale902/discussions/categories/collaborations-correspondence)
+
+Discussions are public. Please do not share confidential proposals, personal information or credentials.
+
 ---
 
 *An evolving collection of experiments, observations, ideas and things made out of curiosity.*
