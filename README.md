@@ -1,58 +1,63 @@
-<p align="center"><img src="editorial-banner.svg" width="1000" alt="A mind in constant exploration. Art, code, literature and human nature."></p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="banner-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="banner-light-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+  <img src="banner-light.svg" width="100%" alt="A mind in constant exploration. Art, code, literature, human nature.">
+</picture>
 
-## An independent creative practice
-
-**Independent developer · Writer · Multidisciplinary creator**
+### Independent developer, writer and multidisciplinary creator
 
 I build software, write, explore art and investigate human behavior, often all at once.
 
-With a background in criminology and experience across research, finance and business operations, I approach technology through a human lens. I'm as interested in the architecture of a system as I am in the architecture of a story.
+My background is in criminology, with experience across research, finance and business operations. I'm as interested in the architecture of a system as I am in the architecture of a story.
 
-**[Explore my open-source work](https://github.com/katiale902?tab=repositories)** · **[Start a collaboration](https://github.com/katiale902/katiale902/discussions/1)**
+**[Start a conversation](https://github.com/katiale902/katiale902/discussions/1)** &nbsp;·&nbsp; **[See all repositories](https://github.com/katiale902?tab=repositories)**
 
-## Selected work
+## Open source
 
-| Project | What I'm exploring |
-| --- | --- |
-| **[Trace Lab](https://github.com/katiale902/trace-lab)** · Public repository | Digital forensics, defensive security and reproducible investigation exercises. |
-| **Lisbon Dreaming** · In development | An independent home for art, literature, creative people and community. |
-| **DailyFlow** · In development | Thoughtful productivity software for a wandering mind. |
-| **Jobcat** · In development | Automation and tools for navigating the job-search process. |
+**[Trace Lab](https://github.com/katiale902/trace-lab)**<br>
+Cybersecurity from first principles. Five investigations, from phishing emails to network traffic, built on synthetic evidence.
 
-*Projects marked “In development” are not linked to private repositories.*
+<details>
+<summary><b>Open the case files</b></summary>
+<br>
 
-## Technology & tools
+| Case | Investigation |
+| :-- | :-- |
+| 001 | [Reading a login log for signs of an attack](https://github.com/katiale902/trace-lab/tree/main/projects/001-auth-log-analysis) |
+| 002 | [Taking apart a phishing email](https://github.com/katiale902/trace-lab/tree/main/projects/002-email-forensics) |
+| 003 | [Checking whether digital evidence was changed](https://github.com/katiale902/trace-lab/tree/main/projects/003-file-integrity) |
+| 004 | [Following suspicious network traffic](https://github.com/katiale902/trace-lab/tree/main/projects/004-network-traffic) |
+| 005 | [Analyzing threat intelligence](https://github.com/katiale902/trace-lab/tree/main/projects/005-threat-intelligence) |
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,swift,html,css,git,github,vscode&perline=8" alt="Python, JavaScript, Swift, HTML, CSS, Git, GitHub and VS Code" />
-  <br>
-  <img src="https://skillicons.dev/icons?i=django,fastapi,sqlite,supabase,vercel,cloudflare,githubactions,netlify&perline=8" alt="Django, FastAPI, SQLite, Supabase, Vercel, Cloudflare, GitHub Actions and Netlify" />
-</p>
+</details>
 
-Also working with Xcode, Netlify, Canva, editorial design and creative writing.
+**[Source Lab](https://github.com/katiale902/source-lab)**<br>
+Web development from first principles, for absolute beginners. Just started, with the first lesson up.
 
-## Beyond code
+## In the studio
 
-**Art & literature**: Creative writing, visual storytelling, independent publishing and design.
+**Lisbon Dreaming**<br>
+An independent magazine and community for upcoming artists, with a board for gigs, skill exchanges and collaborations.
 
-**Investigation & human nature**: Criminology, psychology, legal research, digital forensics and the fragile boundary between evidence and assumption.
+**DailyFlow**<br>
+Thoughtful productivity software for a wandering mind.
 
-**Entrepreneurship**: Independent ventures, community-building and turning unusual ideas into useful experiences.
+**Jobcat**<br>
+Automation and tools for navigating the job search.
 
-## Currently exploring
+## What I work with
 
-What happens when technology, creativity and human behavior stop being separate worlds.
+**Code:** Python, JavaScript, TypeScript, Swift, HTML, CSS<br>
+**Build:** Next.js, Django, FastAPI, Supabase, SQLite<br>
+**Ship:** GitHub Actions, Vercel, Netlify, Cloudflare<br>
+**Create:** Editorial design, creative writing, visual storytelling<br>
+**Investigate:** Criminology, psychology, legal research, digital forensics
 
-## Collaborations & correspondence
+## Let's make something
 
-Good ideas rarely belong to one person.
+Good ideas rarely belong to one person. I'm open to working with developers, artists, writers, designers and researchers on open-source experiments, independent publications and public-interest technology.
 
-I'm open to collaborating with developers, artists, writers, designers and researchers on open-source experiments, independent publications and public-interest technology.
+**[Say hello in Discussions](https://github.com/katiale902/katiale902/discussions/1)** &nbsp;·&nbsp; [Browse collaborations](https://github.com/katiale902/katiale902/discussions/categories/collaborations-correspondence)
 
-**[Start a conversation](https://github.com/katiale902/katiale902/discussions/1)** · [Browse collaboration discussions](https://github.com/katiale902/katiale902/discussions/categories/collaborations-correspondence)
-
-*Discussions are public. Please do not share confidential proposals, personal information or credentials.*
-
----
-
-*An evolving collection of experiments, observations, ideas and things made out of curiosity.*
+<sub>Discussions are public, so please leave out confidential or personal information.</sub>
