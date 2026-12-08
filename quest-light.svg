@@ -2,7 +2,7 @@
 <title>A little world of ideas</title>
 <desc>Original geometric fantasy landscape in soft greens, warm gold, coral and ink. Gentle looping movement in the animated version.</desc>
 <style>
-.float{animation:float 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}.slow{animation-duration:7s;animation-delay:-2s}.glow{animation:glow 3.6s ease-in-out infinite}.twinkle{animation:glow 2.7s ease-in-out infinite}.drift{animation:drift 16s ease-in-out infinite}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}@keyframes glow{0%,100%{opacity:.54}50%{opacity:1}}@keyframes drift{0%,100%{transform:translateX(0)}50%{transform:translateX(14px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+.float{animation:float 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}.slow{animation-duration:5s;animation-delay:0s}.glow{animation:glow 3.6s ease-in-out infinite}.twinkle{animation:glow 2.7s ease-in-out infinite}.drift{animation:drift 16s ease-in-out infinite}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}@keyframes glow{0%,100%{opacity:.54}50%{opacity:1}}@keyframes drift{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
 text{font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 </style>
 <rect width="1200" height="520" rx="24" fill="#fbf7e9"/>
@@ -15,8 +15,8 @@ text{font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe
 <path d="M40 449Q238 360 409 423T773 420T1160 406V480H40Z" fill="#469a85"/>
 <path d="M558 480L659 358H729L823 480Z" fill="#eeb94d" opacity=".65"/>
 <path d="M600 480L666 383H716L775 480Z" fill="#fbf7e9" opacity=".85"/>
-<g class="float slow"><path d="M745 330L836 316L904 328L882 343L790 349Z" fill="#469a85"/><path d="M772 313Q815 290 885 312L904 328L745 330Z" fill="#74b7a4"/><path d="M822 315L832 278L849 315Z" fill="#1e2d30"/><path d="M823 292L846 268L871 292Z" fill="#f1878f"/></g>
-<g class="float"><path d="M965 345L1038 334L1106 345L1073 360L1004 361Z" fill="#469a85"/><path d="M971 337Q1033 318 1101 339L1106 345L965 345Z" fill="#74b7a4"/><path d="M1037 334V295" stroke="#1e2d30" stroke-width="6"/><circle cx="1037" cy="277" r="26" fill="#f1878f"/><circle cx="1020" cy="284" r="16" fill="#f1878f"/></g>
+<g class="float slow"><path d="M745 330H905L881 349H769Z" fill="#469a85"/><path d="M745 330Q825 298 905 330Z" fill="#74b7a4"/><rect x="809" y="284" width="32" height="35" rx="2" fill="#1e2d30"/><path d="M799 286L825 264L851 286Z" fill="#f1878f"/></g>
+<g class="float"><path d="M965 345H1107L1083 362H989Z" fill="#469a85"/><path d="M965 345Q1036 315 1107 345Z" fill="#74b7a4"/><path d="M1036 330V295" stroke="#1e2d30" stroke-width="6"/><circle cx="1036" cy="280" r="26" fill="#f1878f"/></g>
 <g transform="translate(648 249)"><path d="M5 127V35Q5 -10 49 -10Q95 -10 95 35V127Z" fill="#1e2d30"/><path d="M19 126V38Q19 6 49 6Q81 6 81 38V126Z" fill="#eeb94d" class="glow"/><path d="M32 125V49Q32 28 49 28Q67 28 67 49V125Z" fill="#fbf7e9" opacity=".68"/><circle cx="76" cy="85" r="4" fill="#1e2d30"/></g>
 <g fill="#f1878f"><circle cx="591" cy="368" r="7"/><circle cx="971" cy="405" r="6"/><circle cx="1122" cy="412" r="6"/></g>
 <g fill="#eeb94d"><path d="M545 431l8-18 8 18-8 18Z"/><path d="M924 437l6-14 6 14-6 14Z"/></g>
