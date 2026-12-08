@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="hero-title hero-description">
 <title id="hero-title">Open workshop</title>
-<desc id="hero-description">Web tools, digital art, and publishing. Stars scatter over floating islands, and a black cat dashes out of a pink-roofed house.</desc>
+<desc id="hero-description">Web tools, digital art, and publishing. Stars scatter over floating islands, and a black cat runs up the path into the central doorway.</desc>
 <style>
 
 text{font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
@@ -37,17 +37,20 @@ text{font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe
 <path d="M558 480L659 358H729L823 480Z" fill="#eeb94d" opacity=".65"/>
 <path d="M600 480L666 383H716L775 480Z" fill="#fbf7e9" opacity=".85"/>
 <g class="float slow"><path d="M755 330H895L875 350L825 365L775 350Z" fill="#469a85"/><ellipse cx="825" cy="330" rx="70" ry="13" fill="#74b7a4"/><rect x="807" y="295" width="36" height="35" rx="2" fill="#1e2d30"/><path d="M801 296L825 275L849 296Z" fill="#f767c0"/><rect x="821" y="313" width="8" height="17" rx="1" fill="#469a85"/>
-<g transform="translate(875 325)">
-  <g fill="#0c0b12" stroke="#f7e8cd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M-11 0c-6-2-11-4-13-8-2-4-1-8-3-11" fill="none" stroke-width="4"/>
-    <path d="M-11 0c-6-2-11-4-13-8-2-4-1-8-3-11" fill="none" stroke="#0c0b12" stroke-width="2.7"/>
-    <path d="M-15-1c2-7 13-9 21-6l3-5 1-7 5 4 5-3 1 7 5 4-3 4-10 1 7 6 6 1-1 3-8-1L7 2-3 3l-6 6-9 1v-3l6-3 2-4c-1 1-4 1-5-1Z"/>
-    <circle cx="18" cy="-9" r="1.25" fill="#ffe08c" stroke="none"/>
-  </g>
-</g>
 </g>
 <g class="float"><path d="M966 345H1106L1086 365L1036 380L986 365Z" fill="#469a85"/><ellipse cx="1036" cy="345" rx="70" ry="13" fill="#74b7a4"/><rect x="1033" y="315" width="6" height="30" rx="2" fill="#1e2d30"/><circle cx="1036" cy="302" r="21" fill="#f767c0"/></g>
 <g transform="translate(648 249)"><path d="M5 127V35Q5 -10 49 -10Q95 -10 95 35V127Z" fill="#1e2d30"/><path d="M19 126V38Q19 6 49 6Q81 6 81 38V126Z" fill="#eeb94d" class="glow"/><path d="M32 125V49Q32 28 49 28Q67 28 67 49V125Z" fill="#fbf7e9" opacity=".68"/><circle cx="76" cy="85" r="4" fill="#1e2d30"/></g>
+<g transform="translate(697 448)">
+  <g>
+    <g fill="#0c0b12" stroke="#eee2c6" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-12-13c-4 3-6 8-6 12 0 3 6 4 9 1l3-11Z"/>
+      <path d="M7-15c5 2 8 7 8 11 0 3-5 4-8 2l-4-11Z"/>
+      <path d="M-9-27c-2-2-4-5-3-9l-1-9 8 5a15 15 0 0 1 10 0l8-5-1 9c1 4-1 7-3 9 2 4 6 8 6 14C15-5 8-3 0-3s-15-2-15-10c0-6 4-10 6-14Z"/>
+      <path d="M0-11c-1 6 3 9 9 11 6 2 5 9-1 10" fill="none" stroke-width="5"/>
+      <path d="M0-11c-1 6 3 9 9 11 6 2 5 9-1 10" fill="none" stroke="#0c0b12" stroke-width="3.3"/>
+    </g>
+  </g>
+</g>
 <g fill="#f767c0"><circle cx="591" cy="368" r="7"/><circle cx="971" cy="405" r="6"/><circle cx="1122" cy="412" r="6"/></g>
 <g fill="#eeb94d"><path d="M545 431l8-18 8 18-8 18Z"/><path d="M924 437l6-14 6 14-6 14Z"/></g>
 <text class="headline" x="80" y="192" fill="#1e2d30" font-size="93">Open</text>
