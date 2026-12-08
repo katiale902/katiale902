@@ -88,7 +88,7 @@ Hands-on cybersecurity exercises using synthetic data and reproducible examples.
 
 ## A small toolkit
 
-`TypeScript` · `JavaScript` · `Python` · `Swift` · `React` · `Next.js` · `Django` · `Supabase`
+<img src="toolkit-artifacts.svg" width="592" alt="Toolkit: TypeScript, JavaScript, Python, Swift, React, Next.js, Django and Supabase.">
 
 **Also exploring** editorial design, art direction, creative writing and playful interfaces.
 
