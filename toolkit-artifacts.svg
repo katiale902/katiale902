@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="592" height="232" viewBox="0 0 592 232" role="img" aria-labelledby="title">
+  <title id="title">Toolkit inventory</title>
+  <defs><linearGradient id="tile" x2="0" y2="1"><stop stop-color="#24283b"/><stop offset="1" stop-color="#171a28"/></linearGradient></defs>
+  <g transform="translate(8 6)" color="#83caff">
+    <title>TypeScript</title>
+    <rect width="138" height="106" rx="13" fill="url(#tile)" stroke="#575d75"/>
+    <path d="M13 19v-3l4-4h9m86 0h9l4 4v3" fill="none" stroke="currentColor" opacity=".55"/>
+    <g transform="translate(69 43)" fill="currentColor" fill-opacity=".17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0-27 22-14V13L0 27-22 13V-14Z"/><path d="M0-27V27M-22-14 0-5 22-14M-22 13 0-5 22 13" fill="none"/><path d="M0-9 8-5 0 3-8-5Z" fill="currentColor"/>
+    </g>
+    <text x="69" y="90" fill="#f2f1fb" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="600">TypeScript</text>
+  </g>
+  <g transform="translate(154 6)" color="#fbd378">
+    <title>JavaScript</title>
+    <rect width="138" height="106" rx="13" fill="url(#tile)" stroke="#575d75"/>
+    <path d="M13 19v-3l4-4h9m86 0h9l4 4v3" fill="none" stroke="currentColor" opacity=".55"/>
+    <g transform="translate(69 43)" fill="currentColor" fill-opacity=".17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-14-22H14L22-9 17 19 0 25-17 19-22-9Z"/><path d="M-10-22V-27H10V-22M-22-9H22M-17 19H17" fill="none"/><path d="M0-6 7 4 0 14-7 4Z" fill="currentColor"/>
+    </g>
+    <text x="69" y="90" fill="#f2f1fb" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="600">JavaScript</text>
+  </g>
+  <g transform="translate(300 6)" color="#a4e5a0">
+    <title>Python</title>
+    <rect width="138" height="106" rx="13" fill="url(#tile)" stroke="#575d75"/>
+    <path d="M13 19v-3l4-4h9m86 0h9l4 4v3" fill="none" stroke="currentColor" opacity=".55"/>
+    <g transform="translate(69 43)" fill="currentColor" fill-opacity=".17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0-28C14-21 24-9 24 4a24 24 0 0 1-48 0C-24-9-14-21 0-28Z"/><path d="M0 22V-11M0 13-11 3M0 13 11 3M0 3-8-5M0 3 8-5" fill="none"/>
+    </g>
+    <text x="69" y="90" fill="#f2f1fb" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Python</text>
+  </g>
+  <g transform="translate(446 6)" color="#ffa483">
+    <title>Swift</title>
+    <rect width="138" height="106" rx="13" fill="url(#tile)" stroke="#575d75"/>
+    <path d="M13 19v-3l4-4h9m86 0h9l4 4v3" fill="none" stroke="currentColor" opacity=".55"/>
+    <g transform="translate(69 43)" fill="currentColor" fill-opacity=".17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0-24 26-13 20 4 0 24-20 4-26-13Z"/><path d="M0-24V24M-26-13-10-7 0 11 10-7 26-13M-20 4-10-7M20 4 10-7" fill="none"/>
+    </g>
+    <text x="69" y="90" fill="#f2f1fb" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Swift</text>
+  </g>
+  <g transform="translate(8 120)" color="#91ece5">
+    <title>React</title>
+    <rect width="138" height="106" rx="13" fill="url(#tile)" stroke="#575d75"/>
+    <path d="M13 19v-3l4-4h9m86 0h9l4 4v3" fill="none" stroke="currentColor" opacity=".55"/>
+    <g transform="translate(69 43)" fill="currentColor" fill-opacity=".17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <circle r="24"/><g fill="none"><ellipse rx="17" ry="7"/><ellipse rx="17" ry="7" transform="rotate(60)"/><ellipse rx="17" ry="7" transform="rotate(-60)"/></g><circle r="2.5" fill="currentColor"/>
+    </g>
+    <text x="69" y="90" fill="#f2f1fb" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="600">React</text>
+  </g>
+  <g transform="translate(154 120)" color="#d3c8ff">
+    <title>Next.js</title>
+    <rect width="138" height="106" rx="13" fill="url(#tile)" stroke="#575d75"/>
+    <path d="M13 19v-3l4-4h9m86 0h9l4 4v3" fill="none" stroke="currentColor" opacity=".55"/>
+    <g transform="translate(69 43)" fill="currentColor" fill-opacity=".17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-23 24V0a23 23 0 0 1 46 0v24Z"/><path d="M-14 24V1a14 14 0 0 1 28 0v23M-23 24H23" fill="none"/><path d="M0-6 5 2 0 10-5 2Z" fill="currentColor"/>
+    </g>
+    <text x="69" y="90" fill="#f2f1fb" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Next.js</text>
+  </g>
+  <g transform="translate(300 120)" color="#bade91">
+    <title>Django</title>
+    <rect width="138" height="106" rx="13" fill="url(#tile)" stroke="#575d75"/>
+    <path d="M13 19v-3l4-4h9m86 0h9l4 4v3" fill="none" stroke="currentColor" opacity=".55"/>
+    <g transform="translate(69 43)" fill="currentColor" fill-opacity=".17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0-25C-8-30-17-24-17-17s9 11 17 16c8-5 17-9 17-16S8-30 0-25ZM-5-4v29h10v-6h8v-7H5V-4Z"/><circle cy="-16" r="4" fill="none"/>
+    </g>
+    <text x="69" y="90" fill="#f2f1fb" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Django</text>
+  </g>
+  <g transform="translate(446 120)" color="#8bf0c0">
+    <title>Supabase</title>
+    <rect width="138" height="106" rx="13" fill="url(#tile)" stroke="#575d75"/>
+    <path d="M13 19v-3l4-4h9m86 0h9l4 4v3" fill="none" stroke="currentColor" opacity=".55"/>
+    <g transform="translate(69 43)" fill="currentColor" fill-opacity=".17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5-28-21 4h18l-2 24L21-4H3Z"/><path d="M5-28-5 28" fill="none" opacity=".55"/>
+    </g>
+    <text x="69" y="90" fill="#f2f1fb" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Supabase</text>
+  </g>
+</svg>
