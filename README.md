@@ -2,7 +2,7 @@
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="quest-dark-still.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="quest-light-still.svg">
   <source media="(prefers-color-scheme: dark)" srcset="quest-dark.svg">
-  <img src="quest-light.svg" width="100%" alt="Worlds in the making. Code, editorial design, and open source.">
+  <img src="quest-light.svg" width="100%" alt="At midnight, every bad idea looks like a side project. In the morning, it has a README">
 </picture>
 
 <div align="center">

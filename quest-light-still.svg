@@ -1,28 +1,61 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="hero-title hero-description">
-<title id="hero-title">Worlds in the making</title>
-<desc id="hero-description">Code, editorial design, and open source. A glowing doorway stands over a path between floating islands.</desc>
+<title id="hero-title">At midnight, every bad idea looks like a side project. In the morning, it has a README</title>
+<desc id="hero-description">Stars scatter over floating islands, and a black cat runs up the path into the central doorway.</desc>
 <style>
 
 text{font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-.headline{font-family:Georgia,"Times New Roman",serif;letter-spacing:-2px}
+.headline{font-family:Georgia,"Times New Roman",serif;letter-spacing:-.65px}
 </style>
 <rect width="1200" height="520" rx="24" fill="#fbf7e9"/>
 <rect x="20" y="20" width="1160" height="480" rx="17" stroke="#5f7877" opacity=".25" stroke-width="2" fill="none"/>
 <rect x="40" y="40" width="1120" height="440" rx="14" fill="#daedf0" opacity=".45"/>
 <g opacity=".8" fill="#eeb94d"><path class="twinkle" d="M850 100l5 14 14 5-14 5-5 14-5-14-14-5 14-5Z"/><path class="twinkle" d="M1040 170l4 10 10 4-10 4-4 10-4-10-10-4 10-4Z"/><circle cx="930" cy="67" r="4"/><circle cx="765" cy="167" r="3"/></g>
+<g fill="#8d6226" opacity=".76">
+<path d="M579 104l1 3 3 1-3 1-1 3-1-3-3-1 3-1Z"/>
+<path d="M659 148l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/>
+<path d="M727 82l1 3 3 1-3 1-1 3-1-3-3-1 3-1Z"/>
+<path d="M788 120l1.25 3.75 3.75 1.25-3.75 1.25-1.25 3.75-1.25-3.75-3.75-1.25 3.75-1.25Z"/>
+<path d="M915 135l1.5 4.5 4.5 1.5-4.5 1.5-1.5 4.5-1.5-4.5-4.5-1.5 4.5-1.5Z"/>
+<path d="M970 214l1 3 3 1-3 1-1 3-1-3-3-1 3-1Z"/>
+<path d="M1123 159l1.25 3.75 3.75 1.25-3.75 1.25-1.25 3.75-1.25-3.75-3.75-1.25 3.75-1.25Z"/>
+<path d="M691 210l1 3 3 1-3 1-1 3-1-3-3-1 3-1Z"/>
+<circle cx="543" cy="156" r="2"/>
+<circle cx="615" cy="75" r="2.5"/>
+<circle cx="628" cy="208" r="2"/>
+<circle cx="713" cy="122" r="1.8"/>
+<circle cx="820" cy="74" r="2"/>
+<circle cx="955" cy="110" r="2"/>
+<circle cx="1090" cy="134" r="2.5"/>
+<circle cx="1129" cy="216" r="2"/>
+<circle cx="754" cy="236" r="2.5"/>
+<circle cx="886" cy="243" r="2.5"/>
+</g>
 <circle cx="1018" cy="100" r="44" fill="#f6c460" opacity=".88"/>
 <g class="drift" fill="#fbf7e9" opacity=".82"><rect x="770" y="204" width="135" height="18" rx="9"/><rect x="798" y="189" width="92" height="20" rx="10"/><rect x="992" y="253" width="113" height="16" rx="8"/></g>
 <path d="M40 397Q211 334 344 397T670 386T1160 390V480H40Z" fill="#74b7a4" opacity=".7"/>
 <path d="M40 449Q238 360 409 423T773 420T1160 406V480H40Z" fill="#469a85"/>
 <path d="M558 480L659 358H729L823 480Z" fill="#eeb94d" opacity=".65"/>
 <path d="M600 480L666 383H716L775 480Z" fill="#fbf7e9" opacity=".85"/>
-<g class="float slow"><path d="M755 330H895L875 350L825 365L775 350Z" fill="#469a85"/><ellipse cx="825" cy="330" rx="70" ry="13" fill="#74b7a4"/><rect x="807" y="295" width="36" height="35" rx="2" fill="#1e2d30"/><path d="M801 296L825 275L849 296Z" fill="#f767c0"/><rect x="821" y="313" width="8" height="17" rx="1" fill="#469a85"/></g>
+<g class="float slow"><path d="M755 330H895L875 350L825 365L775 350Z" fill="#469a85"/><ellipse cx="825" cy="330" rx="70" ry="13" fill="#74b7a4"/><rect x="807" y="295" width="36" height="35" rx="2" fill="#1e2d30"/><path d="M801 296L825 275L849 296Z" fill="#f767c0"/><rect x="821" y="313" width="8" height="17" rx="1" fill="#469a85"/>
+</g>
 <g class="float"><path d="M966 345H1106L1086 365L1036 380L986 365Z" fill="#469a85"/><ellipse cx="1036" cy="345" rx="70" ry="13" fill="#74b7a4"/><rect x="1033" y="315" width="6" height="30" rx="2" fill="#1e2d30"/><circle cx="1036" cy="302" r="21" fill="#f767c0"/></g>
 <g transform="translate(648 249)"><path d="M5 127V35Q5 -10 49 -10Q95 -10 95 35V127Z" fill="#1e2d30"/><path d="M19 126V38Q19 6 49 6Q81 6 81 38V126Z" fill="#eeb94d" class="glow"/><path d="M32 125V49Q32 28 49 28Q67 28 67 49V125Z" fill="#fbf7e9" opacity=".68"/><circle cx="76" cy="85" r="4" fill="#1e2d30"/></g>
+<g transform="translate(697 448)">
+  <g>
+    <g fill="#0c0b12" stroke="#eee2c6" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-12-13c-4 3-6 8-6 12 0 3 6 4 9 1l3-11Z"/>
+      <path d="M7-15c5 2 8 7 8 11 0 3-5 4-8 2l-4-11Z"/>
+      <path d="M-9-27c-2-2-4-5-3-9l-1-9 8 5a15 15 0 0 1 10 0l8-5-1 9c1 4-1 7-3 9 2 4 6 8 6 14C15-5 8-3 0-3s-15-2-15-10c0-6 4-10 6-14Z"/>
+      <path d="M0-11c-1 6 3 9 9 11 6 2 5 9-1 10" fill="none" stroke-width="5"/>
+      <path d="M0-11c-1 6 3 9 9 11 6 2 5 9-1 10" fill="none" stroke="#0c0b12" stroke-width="3.3"/>
+    </g>
+  </g>
+</g>
 <g fill="#f767c0"><circle cx="591" cy="368" r="7"/><circle cx="971" cy="405" r="6"/><circle cx="1122" cy="412" r="6"/></g>
 <g fill="#eeb94d"><path d="M545 431l8-18 8 18-8 18Z"/><path d="M924 437l6-14 6 14-6 14Z"/></g>
-<text class="headline" x="80" y="192" fill="#1e2d30" font-size="93">Worlds in</text>
-<text class="headline" x="80" y="282" fill="#385b53" font-size="93" font-style="italic">the making</text>
-<text x="83" y="342" fill="#1e2d30" font-size="24">Code, editorial design, and open source.</text>
+<text class="headline" x="80" y="139" fill="#1e2d30" font-size="46">At midnight, every bad idea</text>
+<text class="headline" x="80" y="194" fill="#1e2d30" font-size="46">looks like a side project.</text>
+<text class="headline" x="80" y="267" fill="#1e2d30" font-size="46">In the morning,</text>
+<text class="headline" x="80" y="333" fill="#95245f" font-size="61" font-style="italic">it has a README</text>
 <g stroke="#1e2d30" stroke-width="2.5" fill="none" opacity=".7"><path d="M1105 81v29M1090 95h30"/><circle cx="1105" cy="95" r="23"/></g>
 </svg>
