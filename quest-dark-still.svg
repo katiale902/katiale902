@@ -15,8 +15,8 @@ text{font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe
 <path d="M40 449Q238 360 409 423T773 420T1160 406V480H40Z" fill="#24554e"/>
 <path d="M558 480L659 358H729L823 480Z" fill="#ffe08c" opacity=".65"/>
 <path d="M600 480L666 383H716L775 480Z" fill="#101c22" opacity=".85"/>
-<g class="float slow"><path d="M745 330L836 316L904 328L882 343L790 349Z" fill="#24554e"/><path d="M772 313Q815 290 885 312L904 328L745 330Z" fill="#326d67"/><path d="M822 315L832 278L849 315Z" fill="#f7f2de"/><path d="M823 292L846 268L871 292Z" fill="#fa9d9b"/></g>
-<g class="float"><path d="M965 345L1038 334L1106 345L1073 360L1004 361Z" fill="#24554e"/><path d="M971 337Q1033 318 1101 339L1106 345L965 345Z" fill="#326d67"/><path d="M1037 334V295" stroke="#f7f2de" stroke-width="6"/><circle cx="1037" cy="277" r="26" fill="#fa9d9b"/><circle cx="1020" cy="284" r="16" fill="#fa9d9b"/></g>
+<g class="float slow"><path d="M745 330H905L881 349H769Z" fill="#24554e"/><path d="M745 330Q825 298 905 330Z" fill="#326d67"/><rect x="809" y="284" width="32" height="35" rx="2" fill="#f7f2de"/><path d="M799 286L825 264L851 286Z" fill="#fa9d9b"/></g>
+<g class="float"><path d="M965 345H1107L1083 362H989Z" fill="#24554e"/><path d="M965 345Q1036 315 1107 345Z" fill="#326d67"/><path d="M1036 330V295" stroke="#f7f2de" stroke-width="6"/><circle cx="1036" cy="280" r="26" fill="#fa9d9b"/></g>
 <g transform="translate(648 249)"><path d="M5 127V35Q5 -10 49 -10Q95 -10 95 35V127Z" fill="#f7f2de"/><path d="M19 126V38Q19 6 49 6Q81 6 81 38V126Z" fill="#ffe08c" class="glow"/><path d="M32 125V49Q32 28 49 28Q67 28 67 49V125Z" fill="#101c22" opacity=".68"/><circle cx="76" cy="85" r="4" fill="#f7f2de"/></g>
 <g fill="#fa9d9b"><circle cx="591" cy="368" r="7"/><circle cx="971" cy="405" r="6"/><circle cx="1122" cy="412" r="6"/></g>
 <g fill="#ffe08c"><path d="M545 431l8-18 8 18-8 18Z"/><path d="M924 437l6-14 6 14-6 14Z"/></g>
