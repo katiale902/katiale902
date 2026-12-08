@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="hero-title hero-description">
-<title id="hero-title">Worlds in the making</title>
-<desc id="hero-description">Code, editorial design, and open source. A glowing doorway stands over a path between floating islands.</desc>
+<title id="hero-title">Open workshop</title>
+<desc id="hero-description">Web tools, digital art, and publishing. A glowing doorway stands over a path between floating islands.</desc>
 <style>
 
 text{font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
@@ -21,8 +21,8 @@ text{font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe
 <g transform="translate(648 249)"><path d="M5 127V35Q5 -10 49 -10Q95 -10 95 35V127Z" fill="#f7f2de"/><path d="M19 126V38Q19 6 49 6Q81 6 81 38V126Z" fill="#ffe08c" class="glow"/><path d="M32 125V49Q32 28 49 28Q67 28 67 49V125Z" fill="#101c22" opacity=".68"/><circle cx="76" cy="85" r="4" fill="#f7f2de"/></g>
 <g fill="#f767c0"><circle cx="591" cy="368" r="7"/><circle cx="971" cy="405" r="6"/><circle cx="1122" cy="412" r="6"/></g>
 <g fill="#ffe08c"><path d="M545 431l8-18 8 18-8 18Z"/><path d="M924 437l6-14 6 14-6 14Z"/></g>
-<text class="headline" x="80" y="192" fill="#f7f2de" font-size="93">Worlds in</text>
-<text class="headline" x="80" y="282" fill="#f767c0" font-size="93" font-style="italic">the making</text>
-<text x="83" y="342" fill="#f7f2de" font-size="24">Code, editorial design, and open source.</text>
+<text class="headline" x="80" y="192" fill="#f7f2de" font-size="93">Open</text>
+<text class="headline" x="80" y="282" fill="#f767c0" font-size="93" font-style="italic">workshop</text>
+<text x="83" y="342" fill="#f7f2de" font-size="24">Web tools, digital art, and publishing.</text>
 <g stroke="#f7f2de" stroke-width="2.5" fill="none" opacity=".7"><path d="M1105 81v29M1090 95h30"/><circle cx="1105" cy="95" r="23"/></g>
 </svg>
