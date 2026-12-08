@@ -1,63 +1,104 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="banner-dark-still.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="banner-light-still.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-  <img src="banner-light.svg" width="100%" alt="A mind in constant exploration. Art, code, literature, human nature.">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="quest-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="quest-light-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="quest-dark.svg">
+  <img src="quest-light.svg" width="100%" alt="An original whimsical geometric creative landscape with floating islands, a doorway of light, and a path through ideas.">
 </picture>
 
-### Independent developer, writer and multidisciplinary creator
+<div align="center">
 
-I build software, write, explore art and investigate human behavior, often all at once.
+### Independent creative practice
 
-My background is in criminology, with experience across research, finance and business operations. I'm as interested in the architecture of a system as I am in the architecture of a story.
+**Designing little worlds, building useful things, and following curious ideas wherever they lead.**
 
-**[Start a conversation](https://github.com/katiale902/katiale902/discussions/1)** &nbsp;·&nbsp; **[See all repositories](https://github.com/katiale902?tab=repositories)**
+[**Explore my projects**](#choose-a-path) &nbsp; · &nbsp; [**Open source**](#open-source-labs) &nbsp; · &nbsp; [**Collaborate**](#work-together)
 
-## Open source
+</div>
 
-**[Trace Lab](https://github.com/katiale902/trace-lab)**<br>
-Cybersecurity from first principles. Five investigations, from phishing emails to network traffic, built on synthetic evidence.
+---
+
+<a id="choose-a-path"></a>
+## Choose a path
+
+The map is never finished. Pick a door.
 
 <details>
-<summary><b>Open the case files</b></summary>
+<summary><b>01 · The atelier</b> &nbsp; | &nbsp; Art, editorial and community</summary>
+
 <br>
 
-| Case | Investigation |
-| :-- | :-- |
-| 001 | [Reading a login log for signs of an attack](https://github.com/katiale902/trace-lab/tree/main/projects/001-auth-log-analysis) |
-| 002 | [Taking apart a phishing email](https://github.com/katiale902/trace-lab/tree/main/projects/002-email-forensics) |
-| 003 | [Checking whether digital evidence was changed](https://github.com/katiale902/trace-lab/tree/main/projects/003-file-integrity) |
-| 004 | [Following suspicious network traffic](https://github.com/katiale902/trace-lab/tree/main/projects/004-network-traffic) |
-| 005 | [Analyzing threat intelligence](https://github.com/katiale902/trace-lab/tree/main/projects/005-threat-intelligence) |
+**[Lisbon Dreaming](https://github.com/katiale902/lisbon-dreaming)**
+
+An independent editorial world for creative people, original stories, collaborations and gathering around ideas.
 
 </details>
 
-**[Source Lab](https://github.com/katiale902/source-lab)**<br>
-Web development from first principles, for absolute beginners. Just started, with the first lesson up.
+<details>
+<summary><b>02 · The workshop</b> &nbsp; | &nbsp; Tools for everyday life</summary>
 
-## In the studio
+<br>
 
-**Lisbon Dreaming**<br>
-An independent magazine and community for upcoming artists, with a board for gigs, skill exchanges and collaborations.
+**[DailyFlow](https://github.com/katiale902/DailyFlow)**
 
-**DailyFlow**<br>
-Thoughtful productivity software for a wandering mind.
+A thoughtful personal planning experience built around clarity, focus and gentle momentum.
 
-**Jobcat**<br>
-Automation and tools for navigating the job search.
+**[Life Dashboard](https://github.com/katiale902/life-dashboard)**
 
-## What I work with
+A visual place to turn possibilities into small, meaningful actions.
 
-**Code:** Python, JavaScript, TypeScript, Swift, HTML, CSS<br>
-**Build:** Next.js, Django, FastAPI, Supabase, SQLite<br>
-**Ship:** GitHub Actions, Vercel, Netlify, Cloudflare<br>
-**Create:** Editorial design, creative writing, visual storytelling<br>
-**Investigate:** Criminology, psychology, legal research, digital forensics
+</details>
 
-## Let's make something
+<details>
+<summary><b>03 · The observatory</b> &nbsp; | &nbsp; Software experiments</summary>
 
-Good ideas rarely belong to one person. I'm open to working with developers, artists, writers, designers and researchers on open-source experiments, independent publications and public-interest technology.
+<br>
 
-**[Say hello in Discussions](https://github.com/katiale902/katiale902/discussions/1)** &nbsp;·&nbsp; [Browse collaborations](https://github.com/katiale902/katiale902/discussions/categories/collaborations-correspondence)
+**[Jobcat](https://github.com/katiale902/Jobcat)**
 
-<sub>Discussions are public, so please leave out confidential or personal information.</sub>
+Exploring thoughtful automation and better ways to navigate complex workflows.
+
+**[Community Bazar](https://github.com/katiale902/Community-bazar)**
+
+An experiment in bringing people, ideas and independent projects together.
+
+</details>
+
+<details>
+<summary><b>04 · The library</b> &nbsp; | &nbsp; Learn in public</summary>
+
+<br>
+
+**[Source Lab](https://github.com/katiale902/source-lab)**
+
+Learning web development from first principles, one approachable chapter at a time.
+
+**[Trace Lab](https://github.com/katiale902/trace-lab)**
+
+Hands-on cybersecurity exercises using synthetic data and reproducible examples.
+
+</details>
+
+<a id="open-source-labs"></a>
+## Open source labs
+
+| Explore | What's inside |
+| :-- | :-- |
+| [Source Lab](https://github.com/katiale902/source-lab) | Small lessons in the craft of building for the web |
+| [Trace Lab](https://github.com/katiale902/trace-lab) | Structured security learning and technical experiments |
+
+## A small toolkit
+
+`TypeScript` · `JavaScript` · `Python` · `Swift` · `React` · `Next.js` · `Django` · `Supabase`
+
+**Also exploring** editorial design, art direction, creative writing and playful interfaces.
+
+<a id="work-together"></a>
+## Work together
+
+I like projects that make room for imagination and practical craft. If you're building something unusual, thoughtful or genuinely useful, I'd love to hear about it.
+
+[**Start a conversation**](https://github.com/katiale902/katiale902/discussions) &nbsp; · &nbsp; [**Browse repositories**](https://github.com/katiale902?tab=repositories)
+
+<sub>Conversations on GitHub Discussions are public. Please don't share private information.</sub>
+
+<sub>Original artwork inspired by the spirit of exploration and discovery. Not affiliated with Nintendo or The Legend of Zelda.</sub>
