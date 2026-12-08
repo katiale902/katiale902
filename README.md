@@ -1,8 +1,8 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="quest-dark-still.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="quest-light-still.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="quest-dark.svg">
-  <img src="quest-light.svg" width="100%" alt="At midnight, every bad idea looks like a side project. In the morning, it has a README">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/katiale902/katiale902/2496064641a75ced46456228cbc04af2bc8df1af71e69d63e78e48f686093e8a/quest-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/katiale902/katiale902/2496064641a75ced46456228cbc04af2bc8df1af71e69d63e78e48f686093e8a/quest-light-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/katiale902/katiale902/2496064641a75ced46456228cbc04af2bc8df1af71e69d63e78e48f686093e8a/quest-dark.svg">
+  <img src="https://raw.githubusercontent.com/katiale902/katiale902/2496064641a75ced46456228cbc04af2bc8df1af71e69d63e78e48f686093e8a/quest-light.svg" width="100%" alt="At midnight, every bad idea looks like a side project. In the morning, it has a README">
 </picture>
 
 <div align="center">
