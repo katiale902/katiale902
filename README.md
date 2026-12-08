@@ -2,14 +2,12 @@
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="quest-dark-still.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="quest-light-still.svg">
   <source media="(prefers-color-scheme: dark)" srcset="quest-dark.svg">
-  <img src="quest-light.svg" width="100%" alt="An original whimsical geometric creative landscape with floating islands, a doorway of light, and a path through ideas.">
+  <img src="quest-light.svg" width="100%" alt="Worlds in the making. Code, editorial design, and open source.">
 </picture>
 
 <div align="center">
 
 ### Independent creative practice
-
-**Designing little worlds, building useful things, and following curious ideas wherever they lead.**
 
 [**Explore my projects**](#choose-a-path) &nbsp; · &nbsp; [**Open source**](#open-source-labs) &nbsp; · &nbsp; [**Collaborate**](#work-together)
 
