@@ -20,69 +20,40 @@
 
 The map is never finished. Pick a door.
 
-<details>
-<summary><b>01 · The atelier</b> &nbsp; | &nbsp; Art, editorial and community</summary>
-
-<br>
-
-**[Lisbon Dreaming](https://github.com/katiale902/lisbon-dreaming)**
-
-An independent editorial world for creative people, original stories, collaborations and gathering around ideas.
-
-</details>
-
-<details>
-<summary><b>02 · The workshop</b> &nbsp; | &nbsp; Tools for everyday life</summary>
-
-<br>
-
-**[DailyFlow](https://github.com/katiale902/DailyFlow)**
-
-A thoughtful personal planning experience built around clarity, focus and gentle momentum.
-
-**[Life Dashboard](https://github.com/katiale902/life-dashboard)**
-
-A visual place to turn possibilities into small, meaningful actions.
-
-</details>
-
-<details>
-<summary><b>03 · The observatory</b> &nbsp; | &nbsp; Software experiments</summary>
-
-<br>
-
-**[Jobcat](https://github.com/katiale902/Jobcat)**
-
-Exploring thoughtful automation and better ways to navigate complex workflows.
-
-**[Community Bazar](https://github.com/katiale902/Community-bazar)**
-
-An experiment in bringing people, ideas and independent projects together.
-
-</details>
-
-<details>
-<summary><b>04 · The library</b> &nbsp; | &nbsp; Learn in public</summary>
-
-<br>
-
-**[Source Lab](https://github.com/katiale902/source-lab)**
-
-Learning web development from first principles, one approachable chapter at a time.
-
-**[Trace Lab](https://github.com/katiale902/trace-lab)**
-
-Hands-on cybersecurity exercises using synthetic data and reproducible examples.
-
-</details>
+| Public projects | What you will find |
+| :-- | :-- |
+| [**Jobcat**](https://github.com/katiale902/jobcat) | Local-first career intelligence, opportunity research and human-controlled application preparation. |
+| [**Life Dashboard**](https://github.com/katiale902/life-dashboard) | A personal dashboard for energy, daily actions and long-term goals. |
+| [**Source Lab**](https://github.com/katiale902/source-lab) | A hands-on web development curriculum, from first principles to full-stack projects. |
+| [**Trace Lab**](https://github.com/katiale902/trace-lab) | Defensive security, digital investigations and reproducible research with synthetic data. |
 
 <a id="open-source-labs"></a>
-## Open source labs
+## Open source & learning
 
-| Explore | What's inside |
-| :-- | :-- |
-| [Source Lab](https://github.com/katiale902/source-lab) | Small lessons in the craft of building for the web |
-| [Trace Lab](https://github.com/katiale902/trace-lab) | Structured security learning and technical experiments |
+Explore the [MIT-licensed Life Dashboard](https://github.com/katiale902/life-dashboard), learn how systems are built with [Source Lab](https://github.com/katiale902/source-lab), or investigate how they are protected with [Trace Lab](https://github.com/katiale902/trace-lab). Check each repository's license and contribution guidance before reuse.
+
+## In the making
+
+<details open>
+<summary><b>Community Bazar</b> &nbsp; | &nbsp; Upcoming public release</summary>
+
+A request-first community marketplace prototype for React Native, Expo and TypeScript. Instead of listing things to sell, neighbors post what they need. Being prepared as a customizable, MIT-licensed starter for local communities. Not yet a production marketplace.
+
+</details>
+
+<details>
+<summary><b>The atelier</b> &nbsp; | &nbsp; Creative projects</summary>
+
+**Lisbon Dreaming** · An independent editorial world for creative people, original stories and collaboration.
+
+</details>
+
+<details>
+<summary><b>The workshop</b> &nbsp; | &nbsp; Everyday tools</summary>
+
+**DailyFlow** · A personal planning experience built around clarity, focus and gentle momentum.
+
+</details>
 
 ## A small toolkit
 
