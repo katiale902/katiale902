@@ -9,9 +9,7 @@
 
 ### Independent creative practice
 
-[**Explore my projects**](#choose-a-path) &nbsp; · &nbsp; [**Open source**](#open-source-labs) &nbsp; · &nbsp; [**Collaborate**](#work-together)
-
-[Buy me a coffee](https://www.buymeacoffee.com/vin_kotik)
+[**Explore my projects**](#choose-a-path) &nbsp; · &nbsp; [**Open source**](#open-source-labs) &nbsp; · &nbsp; [**Collaborate**](#work-together) &nbsp; · &nbsp; [**Buy me a coffee**](https://www.buymeacoffee.com/vin_kotik)
 
 </div>
 
