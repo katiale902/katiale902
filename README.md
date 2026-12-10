@@ -26,22 +26,16 @@ The map is never finished. Pick a door.
 | :-- | :-- |
 | [**Jobcat**](https://github.com/katiale902/jobcat) | Local-first career intelligence, opportunity research and human-controlled application preparation. |
 | [**Life Dashboard**](https://github.com/katiale902/life-dashboard) | A personal dashboard for energy, daily actions and long-term goals. |
+| [**Community Bazar**](https://github.com/katiale902/Community-bazar) | A request-first community marketplace prototype and evolving MIT-licensed React Native starter. |
 | [**Source Lab**](https://github.com/katiale902/source-lab) | A hands-on web development curriculum, from first principles to full-stack projects. |
 | [**Trace Lab**](https://github.com/katiale902/trace-lab) | Defensive security, digital investigations and reproducible research with synthetic data. |
 
 <a id="open-source-labs"></a>
 ## Open source & learning
 
-Explore the [MIT-licensed Life Dashboard](https://github.com/katiale902/life-dashboard), learn how systems are built with [Source Lab](https://github.com/katiale902/source-lab), or investigate how they are protected with [Trace Lab](https://github.com/katiale902/trace-lab). Check each repository's license and contribution guidance before reuse.
+Fork [Community Bazar](https://github.com/katiale902/Community-bazar) or [Life Dashboard](https://github.com/katiale902/life-dashboard), both MIT-licensed. Learn how systems are built with [Source Lab](https://github.com/katiale902/source-lab), or how they are protected with [Trace Lab](https://github.com/katiale902/trace-lab). Check each repository's license and contribution guidance before reuse.
 
 ## In the making
-
-<details open>
-<summary><b>Community Bazar</b> &nbsp; | &nbsp; Upcoming public release</summary>
-
-A request-first community marketplace prototype for React Native, Expo and TypeScript. Instead of listing things to sell, neighbors post what they need. Being prepared as a customizable, MIT-licensed starter for local communities. Not yet a production marketplace.
-
-</details>
 
 <details>
 <summary><b>The atelier</b> &nbsp; | &nbsp; Creative projects</summary>
