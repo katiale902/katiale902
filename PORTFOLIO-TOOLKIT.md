@@ -35,3 +35,7 @@ Apply the workflow when it is relevant, even for future repositories. An existin
 ## Shared creative image workflow
 
 [Image production guide](IMAGE-PRODUCTION.md): text-to-image, reference conditioning, masked editing, variant and provenance planning. Use with existing creative skills; no model installation or account changes.
+
+## Portfolio delivery standard v2 (2026-12-21)
+
+[Shared workflow](.agents/skills/portfolio-delivery/SKILL.md) extends the earlier engineering-evidence, visual and creative guidance without replacing it. The v2 standard combines test-first delivery, two-pass review, PR evidence, brand-aware marketing, structured founder decisions and manual knowledge/agent handoffs. Local adaptations are proposed on separate review branches; not merged automatically and no global plugin installed. See [future repository template](PORTFOLIO-NEW-PROJECT.md) for new projects. Existing app-specific scope and current evidence take precedence.
