@@ -13,3 +13,9 @@ Read [portfolio-engineering-evidence](.agents/skills/portfolio-engineering-evide
 ## Portfolio delivery standard
 
 Read [portfolio-delivery](.agents/skills/portfolio-delivery/SKILL.md) for development, debugging, review, launch, relevant marketing and founder operations. Apply only the relevant sections; existing project rules and approved scope take precedence. Use the same instructions in Claude and Codex. This is instruction-only, not an installed external plugin. No new Actions or unapproved integrations, merges or deployments.
+
+## Prompt design standard
+
+For reusable AI instructions, agent handoffs, prompt evaluations and prompt-learning exercises, read [portfolio-prompt-design](.agents/skills/portfolio-prompt-design/SKILL.md). Apply relevant guidance without new providers, dependencies or automatic execution.
+
+For relevant finance and numerical reporting work, read [portfolio-finance-review](.agents/skills/portfolio-finance-review/SKILL.md); no financial account access or transactions are authorized by this document.

@@ -39,3 +39,11 @@ Apply the workflow when it is relevant, even for future repositories. An existin
 ## Portfolio delivery standard v2 (2026-12-21)
 
 [Shared workflow](.agents/skills/portfolio-delivery/SKILL.md) extends the earlier engineering-evidence, visual and creative guidance without replacing it. The v2 standard combines test-first delivery, two-pass review, PR evidence, brand-aware marketing, structured founder decisions and manual knowledge/agent handoffs. Local adaptations are proposed on separate review branches; not merged automatically and no global plugin installed. See [future repository template](PORTFOLIO-NEW-PROJECT.md) for new projects. Existing app-specific scope and current evidence take precedence.
+
+## Prompt design and evaluation (2026-12-21)
+
+[Provider-neutral prompt workflow](.agents/skills/portfolio-prompt-design/SKILL.md) applies to relevant current and future AI-assisted work. Source Lab and GhostOffice are the initial product pilots; other projects use the guidance when drafting prompts or AI features, not as a new runtime dependency. Follow project-specific rules and verify the actual results.
+
+## Finance operations review (2026-12-21)
+
+[Finance review workflow](.agents/skills/portfolio-finance-review/SKILL.md) guides relevant commerce, founder dashboards, debt planning and GhostOffice work. Start with numerical verification, reconciliation and manual sign-off. No financial integrations, posting or investments are implemented by this policy.
