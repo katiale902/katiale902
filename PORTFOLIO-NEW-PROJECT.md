@@ -12,3 +12,5 @@ When a reference changes, review its license, permissions, privacy, installation
 For AI-assisted features or reusable instructions, also copy the reviewed [portfolio-prompt-design skill](.agents/skills/portfolio-prompt-design/SKILL.md), add its AGENTS.md pointer and define task-specific evaluation fixtures and real permission boundaries. Skip for projects without AI-related work.
 
 For finance or numerical reporting features, copy the reviewed [portfolio-finance-review skill](.agents/skills/portfolio-finance-review/SKILL.md) and require synthetic reconciliation tests and a human review gate.
+
+For public websites and appropriate documentation, copy the reviewed [portfolio-search-discovery skill](.agents/skills/portfolio-search-discovery/SKILL.md) and identify canonical URLs, launch gates and measurement plan. Do not index private applications.
