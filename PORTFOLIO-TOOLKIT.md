@@ -31,3 +31,7 @@ Apply the workflow when it is relevant, even for future repositories. An existin
 - Read repository instructions and existing workflows first; use a documentation or feature branch.
 - Only after owner approval should tooling be installed on an isolated machine, pinned, audited, measured and rolled out. No automatic release hooks, Actions, MCP server registration or background relay.
 - Record only verified results. For new projects, link this reference from AGENTS.md and retain a reviewable local version if offline use is required.
+
+## Evaluation status
+
+[LeanToken pilot protocol and measured manual baseline](LEANTOKEN-PILOT.md): stage 1 complete; live upstream execution and host configuration pending separate approval. No estimated account savings.
