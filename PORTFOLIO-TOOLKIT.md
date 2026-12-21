@@ -1,0 +1,33 @@
+# Portfolio adoption map
+
+Version 1 · 2026-12-21 · proposed instruction-only standard. See [shared workflow](.agents/skills/portfolio-engineering-evidence/SKILL.md).
+
+Apply the workflow when it is relevant, even for future repositories. An existing local policy always takes priority. Both Claude and Codex can read the same SKILL.md; a repository copy or link is not a global tool installation.
+
+| Repository | Initial emphasis |
+|---|---|
+| IMMIGRATION-PARALEGAL-LAB | Fictional case data and provenance; no real case files |
+| ghostoffice | Manual agent handoffs, contribution research and performance evidence |
+| debt-freedom-tracker | Synthetic data, privacy and numerical verification |
+| jobcat-lens | Evidence-backed job and repository research; no automated applications |
+| funkycathaus | Rights-cleared campaign briefs and storyboard review; approved brand and privacy |
+| rebuild-credit-planner | Synthetic data, privacy and numerical verification |
+| casefile-organizer | Fictional case data and provenance; no real case files |
+| it-project-impact-platform | Scoped context, test evidence, least privilege and review |
+| jelly-club | Scoped context, test evidence, least privilege and review |
+| maria-shklovskaia | Rights-cleared campaign briefs and storyboard review; approved brand and privacy |
+| life-dashboard | Local-first privacy, minimal dependencies, regression checks |
+| lisbon-dreaming | Rights-cleared campaign briefs and storyboard review; approved brand and privacy |
+| Community-bazar | Scoped context, test evidence, least privilege and review |
+| jobcat | Evidence-backed job and repository research; no automated applications |
+| trace-lab | Synthetic authorized investigations and reproducible evidence |
+| katiale902 | Scoped context, test evidence, least privilege and review |
+| source-lab | Synthetic authorized investigations and reproducible evidence |
+| DailyFlow | Local-first privacy, minimal dependencies, regression checks |
+| eatingkat | Local-first privacy, minimal dependencies, regression checks |
+ 
+## Rollout
+- Central workflow and project-specific pilot PRs: proposed, not merged.
+- Read repository instructions and existing workflows first; use a documentation or feature branch.
+- Only after owner approval should tooling be installed on an isolated machine, pinned, audited, measured and rolled out. No automatic release hooks, Actions, MCP server registration or background relay.
+- Record only verified results. For new projects, link this reference from AGENTS.md and retain a reviewable local version if offline use is required.
