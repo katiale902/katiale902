@@ -47,3 +47,7 @@ Apply the workflow when it is relevant, even for future repositories. An existin
 ## Finance operations review (2026-12-21)
 
 [Finance review workflow](.agents/skills/portfolio-finance-review/SKILL.md) guides relevant commerce, founder dashboards, debt planning and GhostOffice work. Start with numerical verification, reconciliation and manual sign-off. No financial integrations, posting or investments are implemented by this policy.
+
+## Search discovery (2026-12-21)
+
+[Search discovery standard](.agents/skills/portfolio-search-discovery/SKILL.md) covers technical indexing, original content, intent, AI search, multilingual metadata, image/video search and measurement. Initial pilots: Lisbon Dreaming, Funky Cat Haus and Maria Shklovskaia. Apply to other public projects when relevant; preserve private tools and previews. No global installation or ranking guarantees.
