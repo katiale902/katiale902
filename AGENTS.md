@@ -19,3 +19,7 @@ Read [portfolio-delivery](.agents/skills/portfolio-delivery/SKILL.md) for develo
 For reusable AI instructions, agent handoffs, prompt evaluations and prompt-learning exercises, read [portfolio-prompt-design](.agents/skills/portfolio-prompt-design/SKILL.md). Apply relevant guidance without new providers, dependencies or automatic execution.
 
 For relevant finance and numerical reporting work, read [portfolio-finance-review](.agents/skills/portfolio-finance-review/SKILL.md); no financial account access or transactions are authorized by this document.
+
+## Search discovery standard
+
+For public SEO, search visibility, social metadata, AI answer discovery and public content, read [portfolio-search-discovery](.agents/skills/portfolio-search-discovery/SKILL.md). Preserve launch, privacy, content and brand gates; no automatic installation or external tools.
