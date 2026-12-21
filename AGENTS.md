@@ -9,3 +9,7 @@ For visual art direction, interface copy, or responsive design review, also read
 ## Shared engineering and creative evidence standard
 
 Read [portfolio-engineering-evidence](.agents/skills/portfolio-engineering-evidence/SKILL.md) for relevant development, security, contribution or creative production work. See [adoption map](PORTFOLIO-TOOLKIT.md) for Claude/Codex handoff and pilot status. This is instruction-only; no external tool is installed.
+
+## Portfolio delivery standard
+
+Read [portfolio-delivery](.agents/skills/portfolio-delivery/SKILL.md) for development, debugging, review, launch, relevant marketing and founder operations. Apply only the relevant sections; existing project rules and approved scope take precedence. Use the same instructions in Claude and Codex. This is instruction-only, not an installed external plugin. No new Actions or unapproved integrations, merges or deployments.
