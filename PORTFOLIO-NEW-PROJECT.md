@@ -8,3 +8,7 @@ For every new or revived project, start from the [shared delivery procedure](.ag
 4. Check all pointers; open a documentation PR for owner review. Do not merge, deploy, install plugins, add Actions, activate integrations or create schedules automatically. A document created in Git is not a global installation or actual verified product behavior.
 
 When a reference changes, review its license, permissions, privacy, installation side effects, exact version, and compatibility before choosing whether to adapt it. No automatic synchronization. Keep instructions lean, and omit inapplicable sections.
+
+For AI-assisted features or reusable instructions, also copy the reviewed [portfolio-prompt-design skill](.agents/skills/portfolio-prompt-design/SKILL.md), add its AGENTS.md pointer and define task-specific evaluation fixtures and real permission boundaries. Skip for projects without AI-related work.
+
+For finance or numerical reporting features, copy the reviewed [portfolio-finance-review skill](.agents/skills/portfolio-finance-review/SKILL.md) and require synthetic reconciliation tests and a human review gate.
